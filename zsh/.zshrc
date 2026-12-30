@@ -78,3 +78,5 @@ bindkey '^E' end-of-line
 
 # Added by Antigravity CLI installer
 export PATH="/home/meetrajivvora/.local/bin:$PATH"
+alias defaultdesktop='ujust set-default-desktop'
+alias defaultgamemode='ujust set-default-game-mode'
